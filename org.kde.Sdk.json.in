@@ -194,8 +194,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtbase-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtbase-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "cd837bb9fd631e20439a04eaa0c2f252f19ad92fdf5adf10229d0fbc2fab2d53",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -264,8 +264,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qttools-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "8dab8f3611496486a470ad5f115ceea584f36bc22a2b8b6f6ebdbafbb8160693",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qttools-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "0d3d1a7eba32d1477f36211fb527c2c75f60cb10f3ddc41fdb804fd94147b640",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -294,8 +294,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtshadertools-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "c7d84f436e1aaef39fdcadebf2bd71bdf24dc69497e13f2e0198873cbbfea2ab",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtshadertools-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "f8c5b9c91eca0927198918c537d1b4d515f96dc9a3b178a88a1ff1d2f85c7877",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -323,8 +323,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtlanguageserver-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "552119e37360c06c5fb0b54e91bbfdf8da5a80d2cb1441ef93e966eb3b7a426d",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtlanguageserver-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "4e9315a05fb9ef7c8e33d1077b11ea40a364947a8a77768bb4dab58a189ea7e7",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -363,8 +363,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtdeclarative-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "311f3a2603e1973bb59baef9dfa740a376de713157d4782ee043681e889c9260",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtdeclarative-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "91853e52d7ba958bfd85ea46b5efcf4a3b28b02e7bcd0e7c97a7b797ed6d1ecc",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -392,8 +392,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtwebchannel-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "9afdfb64855b33c1cc16a4fdce69a556876f0d5b9df79d88de7306ffa2dca327",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtwebchannel-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "1bbaf9a23f807f3d1dd749b85bd9c145e8ee9ca9361e00b2321897904209d09e",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -421,8 +421,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtpositioning-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "b060d410fac7413b05a0e7938bbf3325f7ad08d7df14af3956270f0696e76763",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtpositioning-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "8d8a27660c52c45ad71ab552968c1b073912cd09a4eb864ef67b7d6133e74fef",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -507,7 +507,8 @@
                         "patch/chromium-add-app-libdir.patch",
                         "patch/chromium-flatpak-add-initial-sandbox-support.patch",
                         "patch/chromium-flatpak-adjust-paths-for-the-sandbox.patch",
-                        "patch/chromium-flatpak-expose-widevine-into-the-sandbox.patch"
+                        "patch/chromium-flatpak-expose-widevine-into-the-sandbox.patch",
+                        "patch/chromium-077107f.patch"
                     ],
                     "options": [
                         "--directory=src/3rdparty"
@@ -538,8 +539,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtgrpc-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "771852c4e5fbeb3d7c3b2a9aacc13db9efe942a46e7d1454ec1f16092ec3ef9c",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtgrpc-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "b68068b0b60924dde6199950ff0f813feb93f7df62a1f2c854e63dbb6b509f67",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -607,8 +608,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtsvg-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "e4ab39534ec97987b1b9b60ef7f4d3253d5912a69f8c713a01753174a4029331",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtsvg-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "6a7157a9a0556a129ae6582c7fbe57a0d6c0b83083cfcbd38d5d4a93b30c46e1",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -636,8 +637,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtmultimedia-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "3143f53b64257ba2a0685c940f5dce476c75871ff86b516de45cfd54ea93a62d",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtmultimedia-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "5a125bc2bede8c6512296e0f3204a9922741fd144fcae7d4a66b3c007bb125e3",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -665,8 +666,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtspeech-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "9a60ce5bee54a9343740feab2582bffb996812f43d6c5585aade26dbd04933db",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtspeech-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "9df7bab664597abf09d5f3a012a487545125e2a2f8b585681ccfd184d9eacdbd",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -694,8 +695,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtsensors-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "861df58be8808cef777a1b531d7bec804d25733ec34e8ebbdafbe27040319090",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtsensors-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "68965b9ad073c4f535cb6028858f0217cca320a7fca087005d85d7750caaf7fb",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -723,8 +724,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtimageformats-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "0943132b5db8de6b6a7f1d162682173e8763c7ed94e80fd39113292845f67762",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtimageformats-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "20a40732228cf0734c5b2335d4a816c1cab97dcdcc6d13073c0b1065e1c6c608",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -752,8 +753,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtconnectivity-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "ed51f7f02c1f437fcf8a42940c7a84f6c0908c0ec7a4f5a5304fe68f47521954",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtconnectivity-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "e0319d2f365bc128b45b051ac9de54240279d26188256bb9b1e89d3a99f3be62",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -782,8 +783,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtwayland-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "ae14d9bcf1bb3c300a3ab2e6a53f50284e5c6c966a4ac4cc5aedcb1bc74e4d02",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtwayland-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "226cafcfd3b8c009f178d157d0772f902f6ee693ee39d219aba50eef0473c143",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -811,8 +812,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtserialport-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "ba8886a54eee466e57c9fa1341255cc09c462c84baab3ee7b19d67cdbcbd71c3",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtserialport-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "ee05511d4993438b6b2babd8df8f8fae8c5e7aab563090dd81f1f0be9bbb3374",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -840,8 +841,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtwebsockets-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "21690a365cd5fbfa8dea051473e98968df9f4eca0121fed7481d1215b7455a31",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtwebsockets-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "a8d91e4649b22e9f606eb1f363a10f77ac82d1c22945d5ff3c88a8f7410a0d8e",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -870,8 +871,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtscxml-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "adc04875b383256bcd5a412f6f249d363495ea037913ca8c96d723442be38383",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtscxml-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "d86c009901920732e7e579b2bf50e6d6b9e9b64c6f70b75e494eb68b98fd95d5",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -899,8 +900,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtcharts-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "dc5e0599455c78729248a1bb95824fe6a3420e860b8cabc5ac0c7a93c2062bfb",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtcharts-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "ba7ef1ec8fcd1b70d0a0d39d31924009b146ebc38db92b657a39387e33c2cd07",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -928,8 +929,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qt3d-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "d16f7489945c6c9e971cedd4362202a2681f3c10393461e1f5e74425f7fef59a",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qt3d-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "e5f062d3c9ca492e1e2e172f7bf0e35be529805b1294d0b734d77222daad4849",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -957,8 +958,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtnetworkauth-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "17d47be1a724d21775daa873ac7a52c30fd5c4935ba377af48d9b37b39765ed8",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtnetworkauth-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "796fce05afe25a7100e74192567f90ac08f677a02abedbfd436b52efdaed7487",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -991,8 +992,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qttranslations-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "85929c0c30d6f273f23bd879bb69803ea17b010ab73cab2f8abf95357f6f6bbb",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qttranslations-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "5d537a0b849df9a0586fb20435ce232bc3e21e95025134f6ea8f5cc19622158a",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -1021,8 +1022,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtremoteobjects-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "54faf680f7cc84d7f54ae9bd5f98255e5d2d7ab2d6f4d0464a3fbe50f8a55509",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtremoteobjects-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "be13ec1de1b9362a1112913871f390abb0bc85a61ff239eea3929264ace10ad8",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -1050,8 +1051,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qt5compat-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "78cf1c283795312a7fa31c73eb7f7f556b48374adc484f10ad5a3c0bcb59264e",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qt5compat-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "32f47f68de1299d48faf02858be66fd708ee1273b1579e4fad474e7e728318b5",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -1079,8 +1080,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtlocation-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "218696d57c9eb95e8756e9fda62a8eabf94badc507db5f6e8ab9a640c4b0f50d",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtlocation-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "2bf9c9f48550412b2d4d18f3fa7bacd9af9a236a88a1376dc5741be2f6f9eb7b",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -1108,8 +1109,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtquicktimeline-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "6919153c841478c113f0ad20526f40e606590968334762ec6ccbc96002f8da19",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtquicktimeline-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "2dea872fa020f7f0b12a340127c88108cff00439e54f6bfe61853507e8f01617",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -1137,8 +1138,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtquick3d-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "6ced6edbd25fb5a632fe770ae820b376bf50233e8d62002c79a69a505a2e429e",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtquick3d-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "32ba7a637f05ae2e198b215a814a3945b6b9ddd3b5fafff2406436994ccc0843",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -1166,8 +1167,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtgraphs-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "18c4e968785447051d94b01f8e3c975e31ddc46065c0777443cecc50753a4d8c",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtgraphs-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "41bf52c13ab64e69037604187ba8d20463b9d1db292d8e2ad89e1be04a14298d",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -1195,8 +1196,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtquick3dphysics-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "8ddb23147e4677c759d36a65ae50f6b0d0d79fa8590ac89576b91f572918b481",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtquick3dphysics-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "4aefd34b370eac6cd122124bf2e90cd0a9fe8b329bf7c14e2c8ea013bbd3548e",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -1225,8 +1226,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qtquickeffectmaker-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "290c8c3c9835e9d3991cbf7e8fe965992c8f7c8730e694f7cf90fb719c2c63ac",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qtquickeffectmaker-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "9dad8295b7bdd1bdb02a2d25f6c9dafb2d4bcdfcbf4de78fc0879f09f1933cb1",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -1254,8 +1255,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.0/submodules/qthttpserver-everywhere-src-6.12.0.tar.xz",
-                    "sha256": "ede040264551d0930ea5f6c1a4c18a7a3dea59d635e71cd2e81f02567d7814a4",
+                    "url": "https://files.kde.org/qt/official_releases/qt/6.12/6.12.1/submodules/qthttpserver-everywhere-src-6.12.1.tar.xz",
+                    "sha256": "eb2004bc8a9703f19530bc2f95e1b5ab7bbdd719ece8b8b028a7f304d623c02b",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 7927,
@@ -1332,8 +1333,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/fcitx/fcitx5-qt",
-                    "tag": "5.1.16",
-                    "commit": "115750044f3d0db16ca5859808c7da830fd1ff52",
+                    "tag": "5.1.17",
+                    "commit": "bb7dfb0c0bea189d1ebd2d4dab1a1dfbdaed347a",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^([\\d.]+)$"

@@ -67,8 +67,8 @@
         {
             "type": "git",
             "url": "https://code.qt.io/pyside/pyside-setup.git",
-            "tag": "v6.12.0",
-            "commit": "f50facb83fc3dc5f3240c854668c7a6dd93871b2",
+            "tag": "v6.12.1",
+            "commit": "64a6b68ee0c82fe10e73235113f6362593c33a9a",
             "x-checker-data": {
                 "type": "git",
                 "tag-pattern": "^v(6\\.12\\.[0-9]+)$"
