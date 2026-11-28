@@ -1,0 +1,57 @@
+From 077107fabd7908de11e7ae48a801d23bb473b5a0 Mon Sep 17 00:00:00 2001
+From: Mikhail Gavrilov <mikhail.v.gavrilov@gmail.com>
+Date: Wed, 18 Nov 2026 06:25:49 -0800
+Subject: [PATCH] [Linux] Fix hang when the PipeWire camera fails to initialize
+
+With the PipeWire camera enabled, when WebRTC cannot initialize
+PipeWire, the video capture service hangs: Chrome never lists the
+cameras again, getUserMedia() never resolves, and nothing changes after
+PipeWire is back. This happens e.g. when PipeWire is not running while
+Chrome lists the cameras, or when libpipewire is not installed. Chrome
+should list the cameras through V4L2 instead.
+
+VideoCaptureDeviceFactoryWebRtc::OnInitialized() destroys the
+VideoCaptureOptions when initialization did not succeed, and with them
+the PipeWire session, which they hold the only reference to. But WebRTC
+calls OnInitialized() from PipeWireSession::Finish() with the callback
+lock of the session held, and when WebRTC opened the Camera portal
+itself, from the response handler of the portal with its notifier lock
+held. The destructor of the session takes these locks again on the same
+thread, so the thread waits forever.
+
+Destroy the options in a task posted to the thread of the factory,
+after OnInitialized() returns.
+
+With libpipewire missing, this also needs
+https://webrtc-review.googlesource.com/c/src/+/515980 in WebRTC.
+
+Tested with the steps from the bug: with PipeWire stopped, the camera
+list arrives through V4L2 and the permission prompt shows the camera
+with its preview. In a container without libpipewire, together with the
+WebRTC change above, the camera is listed and opened through V4L2.
+
+Bug: 585636763
+Change-Id: I9364bf19f1d1f9d3d5304999324f5a7ec0a4e248
+Reviewed-on: https://chromium-review.googlesource.com/c/chromium/src/+/8816139
+Reviewed-by: Johannes Kron <kron@chromium.org>
+Reviewed-by: Ilya Nikolaevskiy <ilnik@chromium.org>
+Commit-Queue: Ilya Nikolaevskiy <ilnik@chromium.org>
+Cr-Commit-Position: refs/heads/main@{#1747981}
+---
+
+diff --git a/chromium/media/capture/video/linux/video_capture_device_factory_webrtc.cc b/chromium/media/capture/video/linux/video_capture_device_factory_webrtc.cc
+index 3d939684..85c6ac9 100644
+--- a/chromium/media/capture/video/linux/video_capture_device_factory_webrtc.cc
++++ b/chromium/media/capture/video/linux/video_capture_device_factory_webrtc.cc
+@@ -181,7 +181,10 @@
+ void VideoCaptureDeviceFactoryWebRtc::OnInitialized(
+     webrtc::VideoCaptureOptions::Status status) {
+   if (status != webrtc::VideoCaptureOptions::Status::SUCCESS) {
+-    options_.reset();
++    // WebRTC may call this from inside the PipeWire session that `options_`
++    // owns, with the locks of the session held. Destroying the session there
++    // would wait for those locks forever, so destroy it after this returns.
++    origin_task_runner_->DeleteSoon(FROM_HERE, std::move(options_));
+   }
+ 
+   status_ = status;
