@@ -1168,8 +1168,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/fcitx/fcitx5-qt",
-                    "tag": "5.1.16",
-                    "commit": "115750044f3d0db16ca5859808c7da830fd1ff52",
+                    "tag": "5.1.17",
+                    "commit": "bb7dfb0c0bea189d1ebd2d4dab1a1dfbdaed347a",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^([\\d.]+)$"
