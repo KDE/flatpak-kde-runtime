@@ -2784,8 +2784,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/kirigami-addons/kirigami-addons-1.16.1.tar.xz",
-                    "sha256": "124b01267acf603c3afd9fb9599a33fee7a28d65756890163e9593a3932084dd",
+                    "url": "https://download.kde.org/stable/kirigami-addons/kirigami-addons-1.16.2.tar.xz",
+                    "sha256": "71e5c4dcadfb73547450bae0f8bfe3688832045aa7a84e5b9027fe9d810a9673",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 242933,
@@ -3293,8 +3293,8 @@
                         "type": "git",
                         "tag-pattern": "^v([\\d]+\\.[\\d]+\\.(?:[0-8]?[0-9]))$"
                     },
-                    "tag": "v6.8.3",
-                    "commit": "fae34ee82f190146a6320afd3eab6da9e50230dd"
+                    "tag": "v6.8.4",
+                    "commit": "82a80257d6b756844bcd103827ba253652d172c5"
                 },
                 {
                     "type": "shell",
@@ -3320,8 +3320,8 @@
                         "type": "git",
                         "tag-pattern": "^v([\\d]+\\.[\\d]+\\.(?:[0-8]?[0-9]))$"
                     },
-                    "tag": "v6.8.3",
-                    "commit": "43115138d7d07356a9d6fca0771cdf20193d92ea"
+                    "tag": "v6.8.4",
+                    "commit": "0414b9fec1cf06729a70618b10c3f723fb19047a"
                 },
                 {
                     "type": "shell",
@@ -3346,8 +3346,8 @@
                         "type": "git",
                         "tag-pattern": "^v([\\d]+\\.[\\d]+\\.(?:[0-8]?[0-9]))$"
                     },
-                    "tag": "v6.8.3",
-                    "commit": "99a754a7f72ba4940f05417e0b09655806a6d7f3"
+                    "tag": "v6.8.4",
+                    "commit": "86090a60cffa953727810269104c46ac9ac4cb87"
                 },
                 {
                     "type": "shell",
@@ -3413,12 +3413,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/plasma/union.git",
-                    "commit": "65e4d298c1ba84374dd0d08b4ac1a1ea81ac627d",
+                    "commit": "a35956722b55c397740dcdd523062243576c74ee",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d]+\\.[\\d]+\\.(?:[0-8]?[0-9]))$"
                     },
-                    "tag": "v6.8.3"
+                    "tag": "v6.8.4"
                 }
             ]
         },
@@ -3428,8 +3428,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/plasma/6.8.3/ocean-sound-theme-6.8.3.tar.xz",
-                    "sha256": "f13f85e49cac35be429c50e95b21ce281f4a6bba02ecd006a073adcd4f299ab8",
+                    "url": "https://download.kde.org/stable/plasma/6.8.4/ocean-sound-theme-6.8.4.tar.xz",
+                    "sha256": "a2751f8f9140de381422751d3407f812e1e7221800f227d05604337061ded63b",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8761,
