@@ -1303,6 +1303,23 @@
             ]
         },
         {
+            "name": "qt-flatpak-integration",
+            "buildsystem": "cmake-ninja",
+            "builddir": true,
+            "sources": [
+                {
+                    "type": "git",
+                    "url": "https://invent.kde.org/libraries/qt-flatpak-integration.git",
+                    "tag": "v6.12.0",
+                    "x-checker-data": {
+                        "type": "git",
+                        "tag-pattern": "^v([\\d.]+)$"
+                    },
+                    "commit": "9f2e3f0fd7aedaf19d07f6ee5be8b179665cb1cd"
+                }
+            ]
+        },
+        {
             "name": "fcitx5-platforminputcontext",
             "buildsystem": "cmake-ninja",
             "config-opts": [
