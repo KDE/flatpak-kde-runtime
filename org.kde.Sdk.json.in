@@ -446,10 +446,22 @@
             "buildsystem": "cmake-ninja",
             "builddir": true,
             "build-options": {
-                "append-path": "/usr/lib/sdk/node26/bin",
-                "env": [
-                    "npm_config_nodedir=/usr/lib/sdk/node26"
-                ]
+                "append-path": "/usr/lib/sdk/node26/bin:/usr/lib/sdk/llvm22/bin",
+                "prepend-ld-library-path": "/usr/lib/sdk/llvm22/lib",
+                "env": {
+                    "npm_config_nodedir": "/usr/lib/sdk/node26"
+                },
+                "arch": {
+                    "x86_64": {
+                        "config-opts": [
+                            "-DCMAKE_C_COMPILER=clang",
+                            "-DCMAKE_CXX_COMPILER=clang++",
+                            "-DCMAKE_LINKER_TYPE=LLD"
+                        ],
+                        "cflags": "-gdwarf-4",
+                        "cxxflags": "-gdwarf-4"
+                    }
+                }
             },
             "cleanup-platform": [
                 "/lib/libexec/gn",
