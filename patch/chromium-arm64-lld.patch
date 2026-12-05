@@ -1,0 +1,15 @@
+diff --git a/chromium/build/config/compiler/BUILD.gn b/chromium/build/config/compiler/BUILD.gn
+index b621ebc71f9..f83749871f9 100644
+--- a/chromium/build/config/compiler/BUILD.gn
++++ b/chromium/build/config/compiler/BUILD.gn
+@@ -1710,7 +1710,9 @@ config("compiler_codegen") {
+     # This can be removed once https://bugs.llvm.org/show_bug.cgi?id=40348
+     # has been resolved, and -mno-outline is obeyed by the linker during
+     # ThinLTO.
+-    ldflags += [ "-Wl,-mllvm,-enable-machine-outliner=never" ]
++    if (use_lld) {
++      ldflags += [ "-Wl,-mllvm,-enable-machine-outliner=never" ]
++    }
+   }
+ 
+   asmflags = cflags

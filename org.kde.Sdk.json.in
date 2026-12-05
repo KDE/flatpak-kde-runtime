@@ -188,8 +188,8 @@
                 "-DQT_CREATE_VERSIONED_HARD_LINK=OFF",
                 "-DQT_DISABLE_RPATH=ON",
                 "-DBUILD_WITH_PCH=FALSE",
-                "-DQT_FEATURE_openssl_linked=ON",
-                "-DQT_FEATURE_system_sqlite=ON"
+                "-DINPUT_openssl_linked=ON",
+                "-DFEATURE_system_sqlite=ON"
             ],
             "sources": [
                 {
@@ -230,11 +230,11 @@
             "name": "qttools",
             "buildsystem": "cmake-ninja",
             "config-opts": [
-                "-DQT_FEATURE_designer=OFF",
-                "-DQT_FEATURE_pixeltool=OFF",
-                "-DQT_FEATURE_distancefieldgenerator=OFF",
-                "-DQT_FEATURE_qev=OFF",
-                "-DQT_FEATURE_kmap2qmap=OFF"
+                "-DFEATURE_designer=OFF",
+                "-DFEATURE_pixeltool=OFF",
+                "-DFEATURE_distancefieldgenerator=OFF",
+                "-DFEATURE_qev=OFF",
+                "-DFEATURE_kmap2qmap=OFF"
             ],
             "cleanup": [
                 "/bin/linguist",
@@ -449,18 +449,8 @@
                 "append-path": "/usr/lib/sdk/node26/bin:/usr/lib/sdk/llvm22/bin",
                 "prepend-ld-library-path": "/usr/lib/sdk/llvm22/lib",
                 "env": {
-                    "npm_config_nodedir": "/usr/lib/sdk/node26"
-                },
-                "arch": {
-                    "x86_64": {
-                        "config-opts": [
-                            "-DCMAKE_C_COMPILER=clang",
-                            "-DCMAKE_CXX_COMPILER=clang++",
-                            "-DCMAKE_LINKER_TYPE=LLD"
-                        ],
-                        "cflags": "-gdwarf-4",
-                        "cxxflags": "-gdwarf-4"
-                    }
+                    "npm_config_nodedir": "/usr/lib/sdk/node26",
+                    "NINJAFLAGS": "-j6"
                 }
             },
             "cleanup-platform": [
@@ -469,18 +459,23 @@
                 "/resources/qtwebengine_devtools_resources.pak"
             ],
             "config-opts": [
-                "-DQT_FEATURE_webengine_kerberos=ON",
-                "-DQT_FEATURE_webengine_proprietary_codecs=ON",
-                "-DQT_FEATURE_webengine_system_ffmpeg=OFF",
-                "-DQT_FEATURE_webengine_system_freetype=ON",
-                "-DQT_FEATURE_webengine_system_icu=ON",
-                "-DQT_FEATURE_webengine_system_libxml=ON",
-                "-DQT_FEATURE_webengine_webrtc_pipewire=ON",
-                "-DQT_FEATURE_webengine_system_re2=OFF",
-                "-DQT_FEATURE_webenginedriver=OFF",
-                "-DQT_FEATURE_qtpdf_build=ON",
-                "-DQT_FEATURE_qtpdf_widgets_build=ON",
-                "-DQT_FEATURE_qtpdf_quick_build=ON"
+                "-DCMAKE_C_COMPILER=clang",
+                "-DCMAKE_CXX_COMPILER=clang++",
+                "-DCMAKE_LINKER_TYPE=LLD",
+                "-DCMAKE_C_FLAGS_INIT=-gdwarf-4",
+                "-DCMAKE_CXX_FLAGS_INIT=-gdwarf-4",
+                "-DFEATURE_webengine_kerberos=ON",
+                "-DFEATURE_webengine_proprietary_codecs=ON",
+                "-DFEATURE_webengine_system_ffmpeg=OFF",
+                "-DFEATURE_webengine_system_freetype=ON",
+                "-DFEATURE_webengine_system_icu=ON",
+                "-DFEATURE_webengine_system_libxml=ON",
+                "-DFEATURE_webengine_webrtc_pipewire=ON",
+                "-DFEATURE_webengine_system_re2=OFF",
+                "-DFEATURE_webenginedriver=OFF",
+                "-DFEATURE_qtpdf_build=ON",
+                "-DFEATURE_qtpdf_widgets_build=ON",
+                "-DFEATURE_qtpdf_quick_build=ON"
             ],
             "sources": [
                 {
@@ -520,6 +515,7 @@
                         "patch/chromium-flatpak-add-initial-sandbox-support.patch",
                         "patch/chromium-flatpak-adjust-paths-for-the-sandbox.patch",
                         "patch/chromium-flatpak-expose-widevine-into-the-sandbox.patch",
+                        "patch/chromium-arm64-lld.patch",
                         "patch/chromium-077107f.patch"
                     ],
                     "options": [
