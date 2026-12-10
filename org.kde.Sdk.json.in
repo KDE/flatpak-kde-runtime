@@ -194,7 +194,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtbase.git",
-                    "commit": "bebdfd54917e25d1c100e6bd9f5dd53c2e645fd8",
+                    "commit": "46aa5835798404f6608c9c3b881819ee10c5d351",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtbase/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -247,7 +247,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtdeclarative.git",
-                    "commit": "f78bc0b2c6884fd730bf34a931870d67936cf01d",
+                    "commit": "5bc1ac07b2d2c7839368084a4bb97e4c67eb8294",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtdeclarative/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -286,7 +286,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qttools.git",
-                    "commit": "fa40a2d3373b89be0cd0a43fe0c1d047e3d34058",
+                    "commit": "3e3ab58b40734a1b9bbb7e72b2969d1f752351b1",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqttools/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -331,7 +331,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtwebchannel.git",
-                    "commit": "2a157921861e651f43456cb7941b250c89feb736",
+                    "commit": "6a20afaeba182ce6e3faee592e1e85a0d3ec0fc6",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtwebchannel/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -356,7 +356,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtlocation.git",
-                    "commit": "ba48a8b5cedd157d972c08d371ac2581db166bf7",
+                    "commit": "81f560be2274958011c255efa1d2d573874bed11",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtlocation/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -381,7 +381,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtsvg.git",
-                    "commit": "b74f7291f343dcbcb487b020868f042d8fe83098",
+                    "commit": "d2abfb9cb1f036446e5913fadb0f065dab9f0159",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtsvg/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -406,7 +406,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtx11extras.git",
-                    "commit": "c44c4fa86fa0794c25baef4ee1f6272aca8c511a",
+                    "commit": "6695a3df4460577b3fcb5546b45a0c5cb3addac4",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtx11extras/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -431,7 +431,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtmultimedia.git",
-                    "commit": "ff83d119c75cd8406f73ccc08958fe36747e7390",
+                    "commit": "8ddc44103baf166525d6650c842d7f08f651e7bb",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtmultimedia/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -456,7 +456,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtsensors.git",
-                    "commit": "50a61b360877e7c1300df76b5aabf8d75554a398",
+                    "commit": "8c6d11df60d4d783869c2d81568e3178f5ae75ce",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtsensors/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -481,7 +481,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtquickcontrols.git",
-                    "commit": "0c3c18bf8bdac1ef1afdb8aade903edb5c2bc041",
+                    "commit": "af7fc486c8910b51733e1c7e758d50ca1a158b36",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtquickcontrols/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -506,7 +506,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtquickcontrols2.git",
-                    "commit": "e464888c53a641ee44a34ff2350cfb156c8ed59f",
+                    "commit": "5b808e0995d018c6de9f075d4a61f58d3641c11b",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtquickcontrols2/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -531,7 +531,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtgraphicaleffects.git",
-                    "commit": "dfb2e7b2c98a9b7185c300d0b92b4048f5d89ba5",
+                    "commit": "551732fb1d963e53af437e3982a010f69eb76253",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtgraphicaleffects/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -556,7 +556,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtxmlpatterns.git",
-                    "commit": "0b644263abca66503db1ce8a4e126cf358a34685",
+                    "commit": "ed3b333aa56ac193e969725e3c34be9070441271",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtxmlpatterns/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -581,7 +581,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtimageformats.git",
-                    "commit": "c91e4c63c1eaf1e23806d9df10e3d5a9ae353c1d",
+                    "commit": "4076e38d68f05f5e1bcdedb79442d9008f18702c",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtimageformats/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -606,7 +606,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtconnectivity.git",
-                    "commit": "f1be05c8efeb65b77a8bfd21763ab55bb5c04906",
+                    "commit": "7e29434e06372efbb2127d0ef41538ff9aec1597",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtconnectivity/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -631,7 +631,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtwayland.git",
-                    "commit": "df49b9f3badce793a0a9ea850cf1a02cc5bafef6",
+                    "commit": "605b8bc942ab263b9d1892af33a81b408f522ccc",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtwayland/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -656,7 +656,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtvirtualkeyboard.git",
-                    "commit": "859d2a6ee329cc08414410b2ef8c0af77a6853d3",
+                    "commit": "4fc9919ee3fad1d520d0921ba3069dca3c34ff78",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtvirtualkeyboard/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -681,7 +681,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtserialport.git",
-                    "commit": "b64a7eeda9b6a65b5ed01b1b40b07177f0aa4c0f",
+                    "commit": "ca1f2486527e7acf87d466062c035845f9774573",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtserialport/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -706,7 +706,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtwebsockets.git",
-                    "commit": "0f910acb737cefc889ce1088fc60d15bc18efe9c",
+                    "commit": "10eb706b24aa05f4ee69c2f2fec99b21994dfe2b",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtwebsockets/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -731,7 +731,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtcharts.git",
-                    "commit": "1093fb53ced126100d14af30a8adffd29b7ef855",
+                    "commit": "16e9aff210cd4de7192adfc6cd91cdd44ba45a3d",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtcharts/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -756,7 +756,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qt3d.git",
-                    "commit": "208f5835e6c2415c9dc5cbe92bba83aa28bab7ea",
+                    "commit": "c3892c3ee3c0a2b8a050d0a1532f34806636eade",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqt3d/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -781,7 +781,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtspeech.git",
-                    "commit": "aa2376f9b1302222edcd16b4641bbd7004318c00",
+                    "commit": "a384f0d4fb8a2d0743d5dfdf12e40f6d76f8714c",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtspeech/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -832,7 +832,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtnetworkauth.git",
-                    "commit": "510687fa4fdee84dd3d6d166e8f080c484016199",
+                    "commit": "d1ce24a72122c315e3d190c9ebc26ed603b90057",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtnetworkauth/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -857,7 +857,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtgamepad.git",
-                    "commit": "269fc0731f6838a1c02877a83c0ada23659c69fc",
+                    "commit": "9b69ae558f0f9feffe30b0aa8993e270dfcc81ff",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtgamepad/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -882,7 +882,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qttranslations.git",
-                    "commit": "3cbcceb8e3e2e63a4022f1be946c7118c527a83e",
+                    "commit": "388e4f32ed4b28d92bd61b917ba0e6b910e2784d",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqttranslations/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -907,7 +907,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtremoteobjects.git",
-                    "commit": "b2740a7c7f5b6ac810240404a947ca5cff9de5f7",
+                    "commit": "48d10f341279e08c1bc4abb764c2d3ab9a259a51",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://invent.kde.org/api/v4/projects/qt%2Fqt%2Fqtremoteobjects/repository/commits?ref_name=kde/5.15&per_page=1",
@@ -1857,8 +1857,8 @@
                         {
                             "type": "git",
                             "url": "https://invent.kde.org/libraries/qca.git",
-                            "tag": "v2.3.10",
-                            "commit": "df5171e3c4baf346581f15af5a040e61b166a332",
+                            "tag": "v2.3.12",
+                            "commit": "c7de7c95043b7af1846cd55058474cff4508bb6c",
                             "x-checker-data": {
                                 "type": "git",
                                 "tag-pattern": "^v([\\d.]+)$"
@@ -2454,17 +2454,13 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/editorconfig/editorconfig-core-c/archive/refs/tags/v0.12.10.tar.gz",
-                    "sha256": "ab9f897a90fb36cfc34e5b67221e55ab0e3119b3512de8e31029d376c6bab870",
+                    "url": "https://github.com/editorconfig/editorconfig-core-c/archive/refs/tags/v0.12.11.tar.gz",
+                    "sha256": "9d8b420b56a969ea3cf784861c72d26fa0e158fa1494d732df2c8a1480d36a5c",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 14833,
                         "url-template": "https://github.com/editorconfig/editorconfig-core-c/archive/refs/tags/v$version.tar.gz"
                     }
-                },
-                {
-                    "type": "patch",
-                    "path": "750c39e605cb78e038452197653731e93f350f60.patch"
                 },
                 {
                     "type": "shell",
@@ -2783,7 +2779,7 @@
                             "commit": "57ce34025066935f356fd539e6deb7a7a9952618",
                             "x-checker-data": {
                                 "type": "git",
-                                "tag-pattern": "^v([\\d.]+)$"
+                                "tag-pattern": "^v3\\.([\\d.]+)$"
                             }
                         },
                         {
@@ -3275,8 +3271,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/fcitx/fcitx5-qt",
-                    "tag": "5.1.12",
-                    "commit": "ffe0fc8520703dcd1caa1a143a212e3630677ec2",
+                    "tag": "5.1.17",
+                    "commit": "bb7dfb0c0bea189d1ebd2d4dab1a1dfbdaed347a",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^([\\d.]+)$"
