@@ -450,7 +450,7 @@
                 "prepend-ld-library-path": "/usr/lib/sdk/llvm22/lib",
                 "env": {
                     "npm_config_nodedir": "/usr/lib/sdk/node26",
-                    "NINJAFLAGS": "-j6"
+                    "NINJAFLAGS": "-j8"
                 }
             },
             "cleanup-platform": [
@@ -505,7 +505,8 @@
                         "patch/flatpak-includedir-dbus.patch",
                         "patch/qtwebengine-Disbale-xnnpack-on-aarch64.patch",
                         "patch/qtwebengine-pipewire-screen.patch",
-                        "patch/qtwebengine-pipewire-camera.patch"
+                        "patch/qtwebengine-pipewire-camera.patch",
+                        "patch/qtwebengine-respect-cmake-lld.patch"
                     ]
                 },
                 {
@@ -515,7 +516,6 @@
                         "patch/chromium-flatpak-add-initial-sandbox-support.patch",
                         "patch/chromium-flatpak-adjust-paths-for-the-sandbox.patch",
                         "patch/chromium-flatpak-expose-widevine-into-the-sandbox.patch",
-                        "patch/chromium-arm64-lld.patch",
                         "patch/chromium-077107f.patch"
                     ],
                     "options": [
