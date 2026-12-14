@@ -590,8 +590,8 @@
                         {
                             "type": "git",
                             "url": "https://github.com/protocolbuffers/protobuf.git",
-                            "tag": "v36.2",
-                            "commit": "2c74169b34066ceb8ddb6b882fcb3fb32d737a55",
+                            "tag": "v37.0",
+                            "commit": "0ff1aa5eaf4fca1b1c1c6c857182328d02c475b3",
                             "x-checker-data": {
                                 "type": "git",
                                 "tag-pattern": "^(v[\\d.]+)$"
@@ -1296,12 +1296,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/extra-cmake-modules.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "f694cada1ca4cba20bbf3848b2b142ec7f6a5de5"
+                    "commit": "5e732414679bf7c0ce0fc2b6be62b8791d5895db"
                 },
                 {
                     "type": "shell",
@@ -1388,12 +1388,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kwidgetsaddons.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "b2f2294e55f317a8c8415b1460ee127e4836ee06"
+                    "commit": "a75627e7372e343f13d9744a6fb05428f79fec1b"
                 },
                 {
                     "type": "shell",
@@ -1413,12 +1413,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/ki18n.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "b067e5b149e26c03af28076d01df4165366da50a"
+                    "commit": "5b6e9f727adc4e70ee6110e52d3b7785c7427cee"
                 },
                 {
                     "type": "shell",
@@ -1438,12 +1438,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kconfig.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "c6cda9a6f2fe27d944c50a452a05f5211886d51b"
+                    "commit": "085a778bd4d29d1d9b059bef3c99b865e48475b3"
                 },
                 {
                     "type": "shell",
@@ -1463,12 +1463,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/attica.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "41070e4409fd8c3ce8add84a22411932c7d863d1"
+                    "commit": "12c93830737d3ff0e79723f78ce1f044c84cf017"
                 },
                 {
                     "type": "shell",
@@ -1489,12 +1489,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kguiaddons.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "afa6c3d4149c376612e1f04127d70b57f0d55798"
+                    "commit": "b9621a6c2901647be483142b7e09a3bb501e7441"
                 },
                 {
                     "type": "shell",
@@ -1515,12 +1515,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kcoreaddons.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "19b95cd96ca7d81e392661b463dbf55b3c7a9e79"
+                    "commit": "c3e18bda3bbb7a67f06963183019bf182f9039e1"
                 },
                 {
                     "type": "shell",
@@ -1540,12 +1540,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/karchive.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "2b7eb248073687419bd89e90470476b9104fd309"
+                    "commit": "8250e3267d3379386f62e94467bb87b3d4f4d0a5"
                 },
                 {
                     "type": "shell",
@@ -1565,12 +1565,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kcodecs.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "4ad192794723344b9046afbeb5666a237cb7ea2d"
+                    "commit": "17b77651e26360f68a530669d850be9d8977a2b2"
                 },
                 {
                     "type": "shell",
@@ -1590,12 +1590,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kcolorscheme.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "173e530a2b3c7f9dfeef8296500c35c3b616bede"
+                    "commit": "794a7db40a9e5de3d7cbaca7859ed258aa1fca7d"
                 },
                 {
                     "type": "shell",
@@ -1615,12 +1615,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kconfigwidgets.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "804aca8f31f19cd12c2f7900cd994d61e16ab655"
+                    "commit": "e2d2f6be967b9ca5979f153e311f8666a06cef9c"
                 },
                 {
                     "type": "shell",
@@ -1640,12 +1640,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kitemviews.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "4a8558da91337824c5affaab92315af4349fb952"
+                    "commit": "b5ca256abb60aaead75e70bb4e653d46ce376b23"
                 },
                 {
                     "type": "shell",
@@ -1670,12 +1670,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/breeze-icons.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "2c5442ef25eb53db3ca252050bac7cd00f036312"
+                    "commit": "cbb75eec9c120d9c9e97128c6ec29c2a26e3d184"
                 },
                 {
                     "type": "shell",
@@ -1695,12 +1695,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kiconthemes.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "65ef4f83a9f0eeb622dc26be6ac7f78b59d031cc"
+                    "commit": "7e5d41348b4e0489730124440893898b4afa8d45"
                 },
                 {
                     "type": "shell",
@@ -1720,12 +1720,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kwindowsystem.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "870fed584663656db8b5e3d4ec1a7048b5eff25f"
+                    "commit": "09bbe2936791b436ddd4615640da47ac8a87f71e"
                 },
                 {
                     "type": "shell",
@@ -1745,12 +1745,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kauth.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "359cfa4bae52719101a28a31933249b090b3a3f1"
+                    "commit": "a8f1a694f492f36e60b2fc79e8b259d377445bbf"
                 },
                 {
                     "type": "shell",
@@ -1770,12 +1770,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kcrash.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "125e7bc55c160c648e834056f576880d3d4ec360"
+                    "commit": "05c765aa31d3a36238663c639816002397fa1ea8"
                 },
                 {
                     "type": "shell",
@@ -1795,12 +1795,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kdbusaddons.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "c3b71ac02f2e6d99d1209ca5babdeccbd7638b39"
+                    "commit": "6edaa87a4d1581ad5974c136aa179dde2bfa6813"
                 },
                 {
                     "type": "shell",
@@ -1820,7 +1820,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kmime.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$",
@@ -1828,7 +1828,7 @@
                             "<": "7"
                         }
                     },
-                    "commit": "88daab85b349edc599e60c8c8c6e35626ac52c9f"
+                    "commit": "6f37181ee3d8ce9a5f002fa3cd65abc56ef7f425"
                 },
                 {
                     "type": "shell",
@@ -1849,12 +1849,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kservice.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "db76d6a61922c2d2b6977615f7c148c17df53bac"
+                    "commit": "b6380e8512a86daa182fea58f3240f703a48f211"
                 },
                 {
                     "type": "shell",
@@ -1874,12 +1874,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kglobalaccel.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "6be6a98948660073efeb9ed58da0147613cf42fe"
+                    "commit": "aee544c3ba6c60d40ecf4ea088f16452da8aeff7"
                 },
                 {
                     "type": "shell",
@@ -1899,8 +1899,8 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/sonnet.git",
-                    "tag": "v6.32.0",
-                    "commit": "f669e380c1fd1018b6235a9518cb82f183394527",
+                    "tag": "v6.33.0",
+                    "commit": "d7fa8d4c9fddc6dbab3a749ac37b6f25c9e2ed02",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
@@ -1924,8 +1924,8 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kcompletion.git",
-                    "tag": "v6.32.0",
-                    "commit": "651807ca5d483f3ed4a04035c8966f4f9cb444a8",
+                    "tag": "v6.33.0",
+                    "commit": "6656b55960971c05e2b045589a6c607fd08d2a86",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
@@ -1949,12 +1949,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/ktexttemplate.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "83dbcaf77a08117020a1085c538c2a78dde34bad"
+                    "commit": "0ec756fe0043eae18db88e07fb1ff480ce36f697"
                 },
                 {
                     "type": "shell",
@@ -1974,12 +1974,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/ktextwidgets.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "7b7fc2851f61ae1fe3115f084692e84db7861680"
+                    "commit": "683443bb8c7c1fb0058974dbc7d432d46c2ac0df"
                 },
                 {
                     "type": "shell",
@@ -2000,12 +2000,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kxmlgui.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "96a38f7f5d175b31b70aa1f9f71044b42533a5d1"
+                    "commit": "0408999b2924cde9956c317418ce8ec632a0d375"
                 },
                 {
                     "type": "shell",
@@ -2053,12 +2053,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kdoctools.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "a57bb594f85d618efed4f0c45971e9e88279f559"
+                    "commit": "a2753857417236bef3f8ef18f9c9708fcfe4994a"
                 },
                 {
                     "type": "shell",
@@ -2078,12 +2078,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kpackage.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "3f80ac24684807f251f4e6a845d65a09ad682251"
+                    "commit": "78dabc5ce7dd20940454b1dd3ac2bc2e95851d1c"
                 },
                 {
                     "type": "shell",
@@ -2103,12 +2103,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kbookmarks.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "ce5e8a6379b11483af77c841a16e564deb0418f0"
+                    "commit": "70c538f3d8d0e3e6829d983a497faad003239e6d"
                 },
                 {
                     "type": "shell",
@@ -2128,12 +2128,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kfilemetadata.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "5af30ca0aedf4e1190808ae7536245638db0dcf5"
+                    "commit": "68db4da6864009ad269e7046931fde9c1df7d957"
                 },
                 {
                     "type": "shell",
@@ -2178,12 +2178,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/knotifications.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "861007eae4ef3204fbbe545559c2e9f2d4fa2a1c"
+                    "commit": "f1ad1be410b6088136472b967c5456663a440410"
                 },
                 {
                     "type": "shell",
@@ -2205,12 +2205,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kwallet.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "27cd04696d8ce0f9b8b2ed0f7676ae3685ea7365"
+                    "commit": "4d5e4399e2ce3833f57ca74c94adb3f2b5d1e57e"
                 },
                 {
                     "type": "shell",
@@ -2231,12 +2231,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kjobwidgets.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "ffa544437d34110630799207747ee5b048d95704"
+                    "commit": "29270c2de57d9066b007a5b3cc6cf286be1f9036"
                 },
                 {
                     "type": "shell",
@@ -2256,12 +2256,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/solid.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "368e1270e4df5e1a5fa592c040efdfaa6de48799"
+                    "commit": "a43678427b134ccb6b6a012a9f9278abdea60125"
                 },
                 {
                     "type": "shell",
@@ -2281,12 +2281,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kio.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "4a93c0a703bd132da1628b73c22f4a5a08ae988f"
+                    "commit": "304b4fb216224dd645704b80b861c6813fcd1d84"
                 },
                 {
                     "type": "shell",
@@ -2306,12 +2306,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kparts.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "8b0a1513c9ae213838cf5022f9be9c88667d414a"
+                    "commit": "74611ce9137acc1f3c670b1ed2b92d837db26547"
                 },
                 {
                     "type": "shell",
@@ -2331,12 +2331,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kplotting.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "8b1ecca7b9c43171da424d4ba874d0e221ab102a"
+                    "commit": "3ccad6bb2040455a93a24a5843fe853942d0ce07"
                 },
                 {
                     "type": "shell",
@@ -2356,12 +2356,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kded.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "5b4b4cabc2f2a8e7470784f8a8006ba124264eed"
+                    "commit": "e53b395c2f59bfd52471f4c937ef5c5b1bf862f2"
                 },
                 {
                     "type": "shell",
@@ -2382,12 +2382,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kunitconversion.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "ef6e3a3c87357b76647e87b6d448d248c158bcef"
+                    "commit": "10c642c83c53f99c2835dd245020e76577ed32da"
                 },
                 {
                     "type": "shell",
@@ -2407,12 +2407,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kdeclarative.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "f886f20a60425af303a28dc960166358b283f9aa"
+                    "commit": "cbcf43fdf97860ccc3295698df2349022b9e26a7"
                 },
                 {
                     "type": "shell",
@@ -2433,12 +2433,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kirigami.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "8dc2b409e13c4988105fb692b68e191cb52266f7"
+                    "commit": "b395f7a6761a6eaf86d71365c6ea8ba19c97cd2e"
                 },
                 {
                     "type": "shell",
@@ -2458,12 +2458,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kcmutils.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "7347a7c82155bbc94823929746ecec1274b551b0"
+                    "commit": "d65a5b339a1f84f7223536b52cfa10f6c6183fca"
                 },
                 {
                     "type": "shell",
@@ -2484,12 +2484,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/knotifyconfig.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "51b1c799b9606442e4ab24cc7b126a3522a945ab"
+                    "commit": "4e08e39488986a092cbbe16947500ba9e5d073c2"
                 },
                 {
                     "type": "shell",
@@ -2509,12 +2509,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/knewstuff.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "1e03ef1e33b85709860c11356a77db0660921d5b"
+                    "commit": "67d1325eb9924b06b643920d049bc1028aff000f"
                 },
                 {
                     "type": "shell",
@@ -2534,12 +2534,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kidletime.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "099e8c600e81a038b201a17139ce41dab4bb8681"
+                    "commit": "6bcefbaf0200a52f4fbfd0d5ed7b7cfab33c1a0c"
                 },
                 {
                     "type": "shell",
@@ -2559,12 +2559,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/threadweaver.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "3cfb9ba76fa70e7283d57fe8e20a15e307a02d74"
+                    "commit": "d1ef0409c8b399a424016433da4b8a482768f357"
                 },
                 {
                     "type": "shell",
@@ -2584,12 +2584,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kitemmodels.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "6df7110f25ad8645bcab19b2cc8e14ef7df9af66"
+                    "commit": "04a4000d8b534fb8c81de03d9e716169ad054c64"
                 }
             ]
         },
@@ -2603,12 +2603,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kdnssd.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "c002fc389195753d3419f736ae6e3dc5379e1a9a"
+                    "commit": "1b6f177e2097c5fa2069b7156982450e158794d6"
                 },
                 {
                     "type": "shell",
@@ -2628,12 +2628,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kquickcharts.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "578659ff2b6e901ddcda19349a733be6c1b9093a"
+                    "commit": "59ab211060ff3c7d93235c1e26cc1d149c2d1110"
                 },
                 {
                     "type": "shell",
@@ -2653,12 +2653,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/syntax-highlighting.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "3b10888aaaedb01b3c2171a098c5768c467b981c"
+                    "commit": "1e017a960bb58a5b67652e12e64c3d06fe177505"
                 },
                 {
                     "type": "shell",
@@ -2717,12 +2717,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/ktexteditor.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "b729072096847ede21a6f62e4ad0159aa00dbd57"
+                    "commit": "626b380b610768043fdbd7c5dcb61f6b3e3a5281"
                 },
                 {
                     "type": "shell",
@@ -2743,12 +2743,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/frameworkintegration.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "a24d8120c11cd68dfd64b4372b8cc0b29e91c44d"
+                    "commit": "ae9e22780bf559c104b0badae4d3d45ff522a7fa"
                 },
                 {
                     "type": "shell",
@@ -2768,12 +2768,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kpty.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "fab7ace29774fc6cd34ffe9635045681a81bad9f"
+                    "commit": "4bdae5f25d7584640083363f2f91aacb2f20be2e"
                 },
                 {
                     "type": "shell",
@@ -2814,12 +2814,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/qqc2-desktop-style.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "dbd52f82a7c5a2c9e5417e3ccbd92bdf337fca1a"
+                    "commit": "36af17d7332adf081b8fa7667f3ce1e9249cbc1a"
                 },
                 {
                     "type": "shell",
@@ -2840,7 +2840,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kcontacts.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$",
@@ -2848,7 +2848,7 @@
                             "<": "7"
                         }
                     },
-                    "commit": "ee3f3fa13c6fcad113b0fd8038e942c7405c4a02"
+                    "commit": "44813fa41f1a73ae7577bd6f743f378008c07fc2"
                 },
                 {
                     "type": "shell",
@@ -2870,7 +2870,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kcalendarcore.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$",
@@ -2878,7 +2878,7 @@
                             "<": "7"
                         }
                     },
-                    "commit": "8be78d6a81e0090705089eff9b48eb9f57e1b3bd"
+                    "commit": "5524864e43e65852584d9f9c7bf255700f14db90"
                 },
                 {
                     "type": "shell",
@@ -2934,7 +2934,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kholidays.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$",
@@ -2942,7 +2942,7 @@
                             "<": "7"
                         }
                     },
-                    "commit": "9c2b606967cb0edb9574edfef8ab772fc5a45912"
+                    "commit": "693b71be035373d1eaebb67e3642d3dff5208435"
                 },
                 {
                     "type": "shell",
@@ -2962,12 +2962,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/prison.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "417b76ac4b78bb3f95b19111bf98179cd8fc59e0"
+                    "commit": "353eb9647863b51afa5ed63765d8ea1dca3367e0"
                 },
                 {
                     "type": "shell",
@@ -3050,7 +3050,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/syndication.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$",
@@ -3058,7 +3058,7 @@
                             "<": "7"
                         }
                     },
-                    "commit": "a652ccc514d9be3ff60ea476578834a4c98a04da"
+                    "commit": "7a6000611b14b7c90b540153ee7f43527077f9e6"
                 },
                 {
                     "type": "shell",
@@ -3078,12 +3078,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/purpose.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "3c54c53e6d03fd765634e833cdc96a7c3598922d"
+                    "commit": "67b28c2e2707d8fc0ba0fcae4c0f9f94dc8b560e"
                 },
                 {
                     "type": "shell",
@@ -3103,7 +3103,7 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kdav.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$",
@@ -3111,7 +3111,7 @@
                             "<": "7"
                         }
                     },
-                    "commit": "702724999b94b44e03d650d77e6af087b5d483f6"
+                    "commit": "7df764db305368880bad4ee05b095a9e03e71252"
                 },
                 {
                     "type": "shell",
@@ -3132,12 +3132,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/ksvg.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "323b6ebc91ce0cef505a0203e52d1cb90c6f9bad"
+                    "commit": "8cefa575cf1def1870fd964ee95996b7c8db9c91"
                 },
                 {
                     "type": "shell",
@@ -3159,12 +3159,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kimageformats.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "db1d1d0a089dd7209fff86f1e763f9997d64b879"
+                    "commit": "b16ee082514bd2209be42f01cdc0fa528ce9510b"
                 },
                 {
                     "type": "shell",
@@ -3185,12 +3185,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/bluez-qt.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "347dc97785ed6d42229b7dfdc378c4c7ed48fd9a"
+                    "commit": "86c5ce9b6a19bf811f741759ddeb336f6d7d6182"
                 },
                 {
                     "type": "shell",
@@ -3212,12 +3212,12 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/frameworks/kstatusnotifieritem.git",
-                    "tag": "v6.32.0",
+                    "tag": "v6.33.0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
                     },
-                    "commit": "a3fb5ac54c81b29d544978f85084ed5e3d762d1d"
+                    "commit": "463ae01605748f2fb06008989f6cd8efcd4047f3"
                 },
                 {
                     "type": "shell",
@@ -3266,8 +3266,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kio-extras-26.08.3.tar.xz",
-                    "sha256": "5ff1e1091b162cd02c226880a6af93e6908ab32993b420fbe8fc10718e168780",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kio-extras-26.12.0.tar.xz",
+                    "sha256": "03aaf123292172b189d22f2591fa6aded3cd97be0647998d7290aabed53f2883",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
