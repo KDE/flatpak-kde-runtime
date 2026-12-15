@@ -1,7 +1,8 @@
-diff -Naur a/chromium/base/threading/thread_restrictions.h b/chromium/base/threading/thread_restrictions.h
---- a/chromium/base/threading/thread_restrictions.h	2026-07-12 12:03:38.546550573 +0200
-+++ b/chromium/base/threading/thread_restrictions.h	2026-07-12 14:37:30.201212411 +0200
-@@ -408,6 +408,9 @@
+diff --git a/chromium/base/threading/thread_restrictions.h b/chromium/base/threading/thread_restrictions.h
+index 06eb4471129..1796e987c39 100644
+--- a/chromium/base/threading/thread_restrictions.h
++++ b/chromium/base/threading/thread_restrictions.h
+@@ -410,6 +410,9 @@ class ScopedAllowThreadJoinForWebRtcTransport;
  namespace rlz_lib {
  class FinancialPing;
  }
@@ -11,7 +12,7 @@ diff -Naur a/chromium/base/threading/thread_restrictions.h b/chromium/base/threa
  namespace service_manager {
  class ServiceProcessLauncher;
  }
-@@ -647,6 +650,7 @@
+@@ -649,6 +652,7 @@ class BASE_EXPORT ScopedAllowBlocking {
    friend class remoting::
        ScopedBypassIOThreadRestrictions;  // http://crbug.com/1144161
    friend class remoting::ScopedAllowBlockingForCrashReporting;
@@ -19,7 +20,7 @@ diff -Naur a/chromium/base/threading/thread_restrictions.h b/chromium/base/threa
    friend class ui::DrmDisplayHostManager;
    friend class ui::ScopedAllowBlockingForGbmSurface;
    friend class ui::SelectFileDialogLinux;
-@@ -792,6 +796,7 @@
+@@ -796,6 +800,7 @@ class BASE_EXPORT ScopedAllowBaseSyncPrimitives {
    friend class rlz_lib::FinancialPing;
    friend class shell_integration_linux::
        LaunchXdgUtilityScopedAllowBaseSyncPrimitives;
@@ -27,10 +28,11 @@ diff -Naur a/chromium/base/threading/thread_restrictions.h b/chromium/base/threa
    friend class storage::ObfuscatedFileUtil;
    friend class syncer::HttpBridge;
    friend class syncer::GetLocalChangesRequest;
-diff -Naur a/chromium/chrome/browser/resources/sandbox_internals/sandbox_internals.ts b/chromium/chrome/browser/resources/sandbox_internals/sandbox_internals.ts
---- a/chromium/chrome/browser/resources/sandbox_internals/sandbox_internals.ts	2026-07-12 12:03:40.286341903 +0200
-+++ b/chromium/chrome/browser/resources/sandbox_internals/sandbox_internals.ts	2026-07-12 14:37:30.203212419 +0200
-@@ -140,6 +140,7 @@
+diff --git a/chromium/chrome/browser/resources/sandbox_internals/sandbox_internals.ts b/chromium/chrome/browser/resources/sandbox_internals/sandbox_internals.ts
+index 1d2c06f5406..9946482709b 100644
+--- a/chromium/chrome/browser/resources/sandbox_internals/sandbox_internals.ts
++++ b/chromium/chrome/browser/resources/sandbox_internals/sandbox_internals.ts
+@@ -140,6 +140,7 @@ function addGoodBadRow(name: string, result: boolean): HTMLElement {
  function linuxHandler() {
    const suidSandbox = loadTimeData.getBoolean('suid');
    const nsSandbox = loadTimeData.getBoolean('userNs');
@@ -38,7 +40,7 @@ diff -Naur a/chromium/chrome/browser/resources/sandbox_internals/sandbox_interna
  
    let layer1SandboxType = 'None';
    let layer1SandboxCssClass = StatusClass.BAD;
-@@ -149,6 +150,9 @@
+@@ -149,6 +150,9 @@ function linuxHandler() {
    } else if (nsSandbox) {
      layer1SandboxType = 'Namespace';
      layer1SandboxCssClass = StatusClass.GOOD;
@@ -48,9 +50,10 @@ diff -Naur a/chromium/chrome/browser/resources/sandbox_internals/sandbox_interna
    }
  
    addStatusRow('Layer 1 Sandbox', layer1SandboxType, layer1SandboxCssClass);
-diff -Naur a/chromium/chrome/browser/ui/webui/sandbox/sandbox_internals_ui.cc b/chromium/chrome/browser/ui/webui/sandbox/sandbox_internals_ui.cc
---- a/chromium/chrome/browser/ui/webui/sandbox/sandbox_internals_ui.cc	2026-07-12 12:03:40.683814085 +0200
-+++ b/chromium/chrome/browser/ui/webui/sandbox/sandbox_internals_ui.cc	2026-07-12 14:37:30.205212427 +0200
+diff --git a/chromium/chrome/browser/ui/webui/sandbox/sandbox_internals_ui.cc b/chromium/chrome/browser/ui/webui/sandbox/sandbox_internals_ui.cc
+index 62a6f7e438e..8abbaa3a740 100644
+--- a/chromium/chrome/browser/ui/webui/sandbox/sandbox_internals_ui.cc
++++ b/chromium/chrome/browser/ui/webui/sandbox/sandbox_internals_ui.cc
 @@ -13,6 +13,7 @@
  #include "content/public/browser/web_contents.h"
  #include "content/public/browser/web_ui.h"
@@ -59,7 +62,7 @@ diff -Naur a/chromium/chrome/browser/ui/webui/sandbox/sandbox_internals_ui.cc b/
  #include "services/network/public/mojom/content_security_policy.mojom.h"
  
  #include "chrome/grit/sandbox_internals_resources.h"
-@@ -42,6 +43,7 @@
+@@ -42,6 +43,7 @@ static void SetSandboxStatusData(content::WebUIDataSource* source) {
  
    source->AddBoolean("suid", status & sandbox::policy::SandboxLinux::kSUID);
    source->AddBoolean("userNs", status & sandbox::policy::SandboxLinux::kUserNS);
@@ -67,7 +70,7 @@ diff -Naur a/chromium/chrome/browser/ui/webui/sandbox/sandbox_internals_ui.cc b/
    source->AddBoolean("pidNs", status & sandbox::policy::SandboxLinux::kPIDNS);
    source->AddBoolean("netNs", status & sandbox::policy::SandboxLinux::kNetNS);
    source->AddBoolean("seccompBpf",
-@@ -59,7 +61,8 @@
+@@ -59,7 +61,8 @@ static void SetSandboxStatusData(content::WebUIDataSource* source) {
  
    // Require either the setuid or namespace sandbox for our first-layer sandbox.
    bool good_layer1 = (status & sandbox::policy::SandboxLinux::kSUID ||
@@ -77,9 +80,10 @@ diff -Naur a/chromium/chrome/browser/ui/webui/sandbox/sandbox_internals_ui.cc b/
                       status & sandbox::policy::SandboxLinux::kPIDNS &&
                       status & sandbox::policy::SandboxLinux::kNetNS;
    // A second-layer sandbox is also required to be adequately sandboxed.
-diff -Naur a/chromium/content/browser/child_process_host_impl.cc b/chromium/content/browser/child_process_host_impl.cc
---- a/chromium/content/browser/child_process_host_impl.cc	2026-07-12 12:03:44.388570782 +0200
-+++ b/chromium/content/browser/child_process_host_impl.cc	2026-07-12 14:37:30.207567300 +0200
+diff --git a/chromium/content/browser/child_process_host_impl.cc b/chromium/content/browser/child_process_host_impl.cc
+index 1d2ae87bf16..47115e39581 100644
+--- a/chromium/content/browser/child_process_host_impl.cc
++++ b/chromium/content/browser/child_process_host_impl.cc
 @@ -39,6 +39,7 @@
  
  #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS)
@@ -88,7 +92,7 @@ diff -Naur a/chromium/content/browser/child_process_host_impl.cc b/chromium/cont
  #elif BUILDFLAG(IS_MAC)
  #include "base/apple/foundation_util.h"
  #include "content/browser/mac_helpers.h"
-@@ -64,7 +65,12 @@
+@@ -64,7 +65,12 @@ base::FilePath ChildProcessHost::GetChildPath(int flags) {
  #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS)
    // Use /proc/self/exe rather than our known binary path so updates
    // can't swap out the binary from underneath us.
@@ -102,9 +106,10 @@ diff -Naur a/chromium/content/browser/child_process_host_impl.cc b/chromium/cont
      child_path = base::FilePath(base::kProcSelfExe);
    }
  #endif
-diff -Naur a/chromium/content/browser/zygote_host/zygote_host_impl_linux.cc b/chromium/content/browser/zygote_host/zygote_host_impl_linux.cc
---- a/chromium/content/browser/zygote_host/zygote_host_impl_linux.cc	2026-07-12 12:03:44.914283443 +0200
-+++ b/chromium/content/browser/zygote_host/zygote_host_impl_linux.cc	2026-07-12 14:37:30.208212439 +0200
+diff --git a/chromium/content/browser/zygote_host/zygote_host_impl_linux.cc b/chromium/content/browser/zygote_host/zygote_host_impl_linux.cc
+index 836b6c90493..753f65627bf 100644
+--- a/chromium/content/browser/zygote_host/zygote_host_impl_linux.cc
++++ b/chromium/content/browser/zygote_host/zygote_host_impl_linux.cc
 @@ -17,6 +17,7 @@
  #include "base/logging.h"
  #include "base/posix/unix_domain_socket.h"
@@ -121,7 +126,7 @@ diff -Naur a/chromium/content/browser/zygote_host/zygote_host_impl_linux.cc b/ch
  #include "sandbox/linux/services/namespace_sandbox.h"
  #include "sandbox/linux/suid/client/setuid_sandbox_host.h"
  #include "sandbox/linux/suid/common/sandbox.h"
-@@ -76,6 +78,7 @@
+@@ -76,6 +78,7 @@ ZygoteHostImpl::ZygoteHostImpl()
      : use_namespace_sandbox_(false),
        use_suid_sandbox_(false),
        use_suid_sandbox_for_adj_oom_score_(false),
@@ -129,7 +134,7 @@ diff -Naur a/chromium/content/browser/zygote_host/zygote_host_impl_linux.cc b/ch
        sandbox_binary_(),
        zygote_pids_lock_(),
        zygote_pids_() {}
-@@ -114,9 +117,12 @@
+@@ -114,9 +117,12 @@ void ZygoteHostImpl::Init(const base::CommandLine& command_line) {
      sandbox_binary_ = setuid_sandbox_host->GetSandboxBinaryPath().value();
    }
  
@@ -145,7 +150,7 @@ diff -Naur a/chromium/content/browser/zygote_host/zygote_host_impl_linux.cc b/ch
      use_namespace_sandbox_ = true;
    } else if (!command_line.HasSwitch(
                   sandbox::policy::switches::kDisableSetuidSandbox) &&
-@@ -187,19 +193,25 @@
+@@ -187,19 +193,25 @@ pid_t ZygoteHostImpl::LaunchZygote(
      sandbox_host->SetupLaunchEnvironment();
    }
  
@@ -177,7 +182,7 @@ diff -Naur a/chromium/content/browser/zygote_host/zygote_host_impl_linux.cc b/ch
      // The namespace and SUID sandbox will execute the zygote in a new
      // PID namespace, and the main zygote process will then fork from
      // there. Watch now our elaborate dance to find and validate the
-@@ -227,7 +239,11 @@
+@@ -227,7 +239,11 @@ pid_t ZygoteHostImpl::LaunchZygote(
  
      if (real_pid != pid) {
        // Reap the sandbox.
@@ -190,7 +195,7 @@ diff -Naur a/chromium/content/browser/zygote_host/zygote_host_impl_linux.cc b/ch
      }
      pid = real_pid;
    }
-@@ -278,6 +294,10 @@
+@@ -278,6 +294,10 @@ void ZygoteHostImpl::AdjustRendererOOMScore(base::ProcessHandle pid,
      selinux_valid = true;
    }
  
@@ -201,10 +206,11 @@ diff -Naur a/chromium/content/browser/zygote_host/zygote_host_impl_linux.cc b/ch
    if (!use_suid_sandbox_for_adj_oom_score_) {
      if (!base::AdjustOOMScore(pid, score))
        PLOG(ERROR) << "Failed to adjust OOM score of renderer with pid " << pid;
-diff -Naur a/chromium/content/browser/zygote_host/zygote_host_impl_linux.h b/chromium/content/browser/zygote_host/zygote_host_impl_linux.h
---- a/chromium/content/browser/zygote_host/zygote_host_impl_linux.h	2026-07-12 12:03:44.914283443 +0200
-+++ b/chromium/content/browser/zygote_host/zygote_host_impl_linux.h	2026-07-12 14:37:30.209797812 +0200
-@@ -69,6 +69,7 @@
+diff --git a/chromium/content/browser/zygote_host/zygote_host_impl_linux.h b/chromium/content/browser/zygote_host/zygote_host_impl_linux.h
+index 8ef884a7db6..f441900dd63 100644
+--- a/chromium/content/browser/zygote_host/zygote_host_impl_linux.h
++++ b/chromium/content/browser/zygote_host/zygote_host_impl_linux.h
+@@ -69,6 +69,7 @@ class CONTENT_EXPORT ZygoteHostImpl : public ZygoteHost {
    bool use_namespace_sandbox_;
    bool use_suid_sandbox_;
    bool use_suid_sandbox_for_adj_oom_score_;
@@ -212,10 +218,11 @@ diff -Naur a/chromium/content/browser/zygote_host/zygote_host_impl_linux.h b/chr
    std::string sandbox_binary_;
  
    // This lock protects the |zygote_pids_| set.
-diff -Naur a/chromium/content/zygote/zygote_linux.cc b/chromium/content/zygote/zygote_linux.cc
---- a/chromium/content/zygote/zygote_linux.cc	2026-07-12 12:03:45.119573310 +0200
-+++ b/chromium/content/zygote/zygote_linux.cc	2026-07-12 14:37:30.210212447 +0200
-@@ -122,7 +122,7 @@
+diff --git a/chromium/content/zygote/zygote_linux.cc b/chromium/content/zygote/zygote_linux.cc
+index cf72e60382c..903a6d23177 100644
+--- a/chromium/content/zygote/zygote_linux.cc
++++ b/chromium/content/zygote/zygote_linux.cc
+@@ -122,7 +122,7 @@ bool Zygote::ProcessRequests() {
    PCHECK(sigaddset(&sigset, SIGCHLD) == 0);
    PCHECK(sigprocmask(SIG_BLOCK, &sigset, &orig_sigmask) == 0);
  
@@ -224,7 +231,7 @@ diff -Naur a/chromium/content/zygote/zygote_linux.cc b/chromium/content/zygote/z
      // Let the ZygoteHost know we are ready to go.
      // The receiving code is in
      // content/browser/zygote_host/zygote_host_impl_linux.cc.
-@@ -227,6 +227,10 @@
+@@ -227,6 +227,10 @@ bool Zygote::UsingNSSandbox() const {
    return sandbox_flags_ & sandbox::policy::SandboxLinux::kUserNS;
  }
  
@@ -235,10 +242,11 @@ diff -Naur a/chromium/content/zygote/zygote_linux.cc b/chromium/content/zygote/z
  bool Zygote::HandleRequestFromBrowser(int fd) {
    std::vector<base::ScopedFD> fds;
    uint8_t buf[kZygoteMaxMessageLength];
-diff -Naur a/chromium/content/zygote/zygote_linux.h b/chromium/content/zygote/zygote_linux.h
---- a/chromium/content/zygote/zygote_linux.h	2026-07-12 12:03:45.119573310 +0200
-+++ b/chromium/content/zygote/zygote_linux.h	2026-07-12 14:37:30.212212455 +0200
-@@ -64,6 +64,8 @@
+diff --git a/chromium/content/zygote/zygote_linux.h b/chromium/content/zygote/zygote_linux.h
+index 165b758efc8..961afa73f66 100644
+--- a/chromium/content/zygote/zygote_linux.h
++++ b/chromium/content/zygote/zygote_linux.h
+@@ -64,6 +64,8 @@ class Zygote {
    bool UsingSUIDSandbox() const;
    // Returns true if the NS sandbox is active.
    bool UsingNSSandbox() const;
@@ -247,9 +255,10 @@ diff -Naur a/chromium/content/zygote/zygote_linux.h b/chromium/content/zygote/zy
  
    // ---------------------------------------------------------------------------
    // Requests from the browser...
-diff -Naur a/chromium/content/zygote/zygote_main_linux.cc b/chromium/content/zygote/zygote_main_linux.cc
---- a/chromium/content/zygote/zygote_main_linux.cc	2026-07-12 12:03:45.119573310 +0200
-+++ b/chromium/content/zygote/zygote_main_linux.cc	2026-07-12 14:37:30.215212467 +0200
+diff --git a/chromium/content/zygote/zygote_main_linux.cc b/chromium/content/zygote/zygote_main_linux.cc
+index 92f1cddfdd4..63cdbf7f8f7 100644
+--- a/chromium/content/zygote/zygote_main_linux.cc
++++ b/chromium/content/zygote/zygote_main_linux.cc
 @@ -35,6 +35,7 @@
  #include "content/public/common/zygote/zygote_fork_delegate_linux.h"
  #include "content/zygote/zygote_linux.h"
@@ -258,7 +267,7 @@ diff -Naur a/chromium/content/zygote/zygote_main_linux.cc b/chromium/content/zyg
  #include "sandbox/linux/services/init_process_reaper.h"
  #include "sandbox/linux/services/libc_interceptor.h"
  #include "sandbox/linux/services/namespace_sandbox.h"
-@@ -136,6 +137,7 @@
+@@ -136,6 +137,7 @@ static void EnterNamespaceSandbox(sandbox::policy::SandboxLinux* linux_sandbox,
  static void EnterLayerOneSandbox(sandbox::policy::SandboxLinux* linux_sandbox,
                                   const bool using_layer1_sandbox,
                                   const bool using_layer2_sandbox,
@@ -266,7 +275,7 @@ diff -Naur a/chromium/content/zygote/zygote_main_linux.cc b/chromium/content/zyg
                                   base::OnceClosure post_fork_parent_callback) {
    DCHECK(linux_sandbox);
  
-@@ -156,7 +158,8 @@
+@@ -156,7 +158,8 @@ static void EnterLayerOneSandbox(sandbox::policy::SandboxLinux* linux_sandbox,
    } else if (sandbox::NamespaceSandbox::InNewUserNamespace()) {
      EnterNamespaceSandbox(linux_sandbox, std::move(post_fork_parent_callback));
    } else {
@@ -276,7 +285,7 @@ diff -Naur a/chromium/content/zygote/zygote_main_linux.cc b/chromium/content/zyg
    }
  }
  
-@@ -181,8 +184,11 @@
+@@ -181,8 +184,11 @@ bool ZygoteMain(
        linux_sandbox->setuid_sandbox_client()->IsSuidSandboxChild();
    const bool using_namespace_sandbox =
        sandbox::NamespaceSandbox::InNewUserNamespace();
@@ -289,7 +298,7 @@ diff -Naur a/chromium/content/zygote/zygote_main_linux.cc b/chromium/content/zyg
  
    if (using_setuid_sandbox) {
      linux_sandbox->setuid_sandbox_client()->CloseDummyFile();
-@@ -209,7 +215,7 @@
+@@ -209,7 +215,7 @@ bool ZygoteMain(
  
    // Turn on the first layer of the sandbox if the configuration warrants it.
    EnterLayerOneSandbox(
@@ -298,7 +307,7 @@ diff -Naur a/chromium/content/zygote/zygote_main_linux.cc b/chromium/content/zyg
        base::BindOnce(CloseFds, linux_sandbox->GetFileDescriptorsToClose()));
  
    const int sandbox_flags = linux_sandbox->GetStatus();
-@@ -221,6 +227,10 @@
+@@ -221,6 +227,10 @@ bool ZygoteMain(
        !!(sandbox_flags & sandbox::policy::SandboxLinux::kUserNS);
    CHECK_EQ(using_namespace_sandbox, namespace_sandbox_engaged);
  
@@ -309,10 +318,11 @@ diff -Naur a/chromium/content/zygote/zygote_main_linux.cc b/chromium/content/zyg
    Zygote zygote(sandbox_flags, std::move(fork_delegates),
                  base::GlobalDescriptors::Descriptor(
                      static_cast<uint32_t>(kSandboxIPCChannel), GetSandboxFD()));
-diff -Naur a/chromium/sandbox/linux/BUILD.gn b/chromium/sandbox/linux/BUILD.gn
---- a/chromium/sandbox/linux/BUILD.gn	2026-07-12 12:03:47.616581948 +0200
-+++ b/chromium/sandbox/linux/BUILD.gn	2026-07-12 14:37:30.219212483 +0200
-@@ -304,6 +304,10 @@
+diff --git a/chromium/sandbox/linux/BUILD.gn b/chromium/sandbox/linux/BUILD.gn
+index 59ac6d8db40..9b84d41c463 100644
+--- a/chromium/sandbox/linux/BUILD.gn
++++ b/chromium/sandbox/linux/BUILD.gn
+@@ -304,6 +304,10 @@ if (is_linux || is_chromeos) {
  
  component("sandbox_services") {
    sources = [
@@ -323,7 +333,7 @@ diff -Naur a/chromium/sandbox/linux/BUILD.gn b/chromium/sandbox/linux/BUILD.gn
      "services/init_process_reaper.cc",
      "services/init_process_reaper.h",
      "services/proc_util.cc",
-@@ -322,8 +326,10 @@
+@@ -322,8 +326,10 @@ component("sandbox_services") {
  
    defines = [ "SANDBOX_IMPLEMENTATION" ]
  
@@ -336,9 +346,11 @@ diff -Naur a/chromium/sandbox/linux/BUILD.gn b/chromium/sandbox/linux/BUILD.gn
  
    if (compile_credentials) {
      sources += [
-diff -Naur a/chromium/sandbox/linux/services/flatpak_pid_map.cc b/chromium/sandbox/linux/services/flatpak_pid_map.cc
---- a/chromium/sandbox/linux/services/flatpak_pid_map.cc	1970-01-01 01:00:00.000000000 +0100
-+++ b/chromium/sandbox/linux/services/flatpak_pid_map.cc	2026-07-12 14:37:30.220486483 +0200
+diff --git a/chromium/sandbox/linux/services/flatpak_pid_map.cc b/chromium/sandbox/linux/services/flatpak_pid_map.cc
+new file mode 100644
+index 00000000000..58b2ab55238
+--- /dev/null
++++ b/chromium/sandbox/linux/services/flatpak_pid_map.cc
 @@ -0,0 +1,57 @@
 +// Copyright 2020 The Chromium Authors. All rights reserved.
 +// Use of this source code is governed by a BSD-style license that can be
@@ -397,9 +409,11 @@ diff -Naur a/chromium/sandbox/linux/services/flatpak_pid_map.cc b/chromium/sandb
 +}
 +
 +}  // namespace sandbox
-diff -Naur a/chromium/sandbox/linux/services/flatpak_pid_map.h b/chromium/sandbox/linux/services/flatpak_pid_map.h
---- a/chromium/sandbox/linux/services/flatpak_pid_map.h	1970-01-01 01:00:00.000000000 +0100
-+++ b/chromium/sandbox/linux/services/flatpak_pid_map.h	2026-07-12 14:37:30.220669758 +0200
+diff --git a/chromium/sandbox/linux/services/flatpak_pid_map.h b/chromium/sandbox/linux/services/flatpak_pid_map.h
+new file mode 100644
+index 00000000000..22799eb42f7
+--- /dev/null
++++ b/chromium/sandbox/linux/services/flatpak_pid_map.h
 @@ -0,0 +1,46 @@
 +// Copyright 2020 The Chromium Authors. All rights reserved.
 +// Use of this source code is governed by a BSD-style license that can be
@@ -447,9 +461,11 @@ diff -Naur a/chromium/sandbox/linux/services/flatpak_pid_map.h b/chromium/sandbo
 +}  // namespace sandbox
 +
 +#endif
-diff -Naur a/chromium/sandbox/linux/services/flatpak_sandbox.cc b/chromium/sandbox/linux/services/flatpak_sandbox.cc
---- a/chromium/sandbox/linux/services/flatpak_sandbox.cc	1970-01-01 01:00:00.000000000 +0100
-+++ b/chromium/sandbox/linux/services/flatpak_sandbox.cc	2026-07-12 14:37:30.220900336 +0200
+diff --git a/chromium/sandbox/linux/services/flatpak_sandbox.cc b/chromium/sandbox/linux/services/flatpak_sandbox.cc
+new file mode 100644
+index 00000000000..c55af1b6f33
+--- /dev/null
++++ b/chromium/sandbox/linux/services/flatpak_sandbox.cc
 @@ -0,0 +1,576 @@
 +// Copyright 2019 The Chromium Authors. All rights reserved.
 +// Use of this source code is governed by a BSD-style license that can be
@@ -1027,9 +1043,11 @@ diff -Naur a/chromium/sandbox/linux/services/flatpak_sandbox.cc b/chromium/sandb
 +}
 +
 +}  // namespace sandbox
-diff -Naur a/chromium/sandbox/linux/services/flatpak_sandbox.h b/chromium/sandbox/linux/services/flatpak_sandbox.h
---- a/chromium/sandbox/linux/services/flatpak_sandbox.h	1970-01-01 01:00:00.000000000 +0100
-+++ b/chromium/sandbox/linux/services/flatpak_sandbox.h	2026-07-12 14:37:30.221653251 +0200
+diff --git a/chromium/sandbox/linux/services/flatpak_sandbox.h b/chromium/sandbox/linux/services/flatpak_sandbox.h
+new file mode 100644
+index 00000000000..167bbc85945
+--- /dev/null
++++ b/chromium/sandbox/linux/services/flatpak_sandbox.h
 @@ -0,0 +1,118 @@
 +// Copyright 2019 The Chromium Authors. All rights reserved.
 +// Use of this source code is governed by a BSD-style license that can be
@@ -1149,10 +1167,11 @@ diff -Naur a/chromium/sandbox/linux/services/flatpak_sandbox.h b/chromium/sandbo
 +}  // namespace sandbox
 +
 +#endif  // SANDBOX_LINUX_SERVICES_FLATPAK_SANDBOX_H_
-diff -Naur a/chromium/sandbox/policy/BUILD.gn b/chromium/sandbox/policy/BUILD.gn
---- a/chromium/sandbox/policy/BUILD.gn	2026-07-12 12:03:47.641582034 +0200
-+++ b/chromium/sandbox/policy/BUILD.gn	2026-07-12 14:40:51.535445697 +0200
-@@ -115,6 +115,9 @@
+diff --git a/chromium/sandbox/policy/BUILD.gn b/chromium/sandbox/policy/BUILD.gn
+index e06d0c99aa9..0baa2c68ed4 100644
+--- a/chromium/sandbox/policy/BUILD.gn
++++ b/chromium/sandbox/policy/BUILD.gn
+@@ -115,6 +115,9 @@ component("policy") {
        "//sandbox/linux:suid_sandbox_client",
      ]
    }
@@ -1162,9 +1181,10 @@ diff -Naur a/chromium/sandbox/policy/BUILD.gn b/chromium/sandbox/policy/BUILD.gn
    if (is_chromeos) {
      sources += [
        "linux/bpf_ime_policy_linux.cc",
-diff -Naur a/chromium/sandbox/policy/linux/sandbox_linux.cc b/chromium/sandbox/policy/linux/sandbox_linux.cc
---- a/chromium/sandbox/policy/linux/sandbox_linux.cc	2026-07-12 12:03:47.648582059 +0200
-+++ b/chromium/sandbox/policy/linux/sandbox_linux.cc	2026-07-12 14:37:30.225212507 +0200
+diff --git a/chromium/sandbox/policy/linux/sandbox_linux.cc b/chromium/sandbox/policy/linux/sandbox_linux.cc
+index 449273b1961..eab664025e4 100644
+--- a/chromium/sandbox/policy/linux/sandbox_linux.cc
++++ b/chromium/sandbox/policy/linux/sandbox_linux.cc
 @@ -35,6 +35,7 @@
  #include "sandbox/constants.h"
  #include "sandbox/linux/seccomp-bpf-helpers/sigsys_handlers.h"
@@ -1173,7 +1193,7 @@ diff -Naur a/chromium/sandbox/policy/linux/sandbox_linux.cc b/chromium/sandbox/p
  #include "sandbox/linux/services/libc_interceptor.h"
  #include "sandbox/linux/services/namespace_sandbox.h"
  #include "sandbox/linux/services/proc_util.h"
-@@ -230,6 +231,9 @@
+@@ -230,6 +231,9 @@ bool SandboxLinux::PreinitializeSandbox() {
    const int yama_status = Yama::GetStatus();
    yama_is_enforcing_ = (yama_status & Yama::STATUS_PRESENT) &&
                         (yama_status & Yama::STATUS_ENFORCING);
@@ -1183,7 +1203,7 @@ diff -Naur a/chromium/sandbox/policy/linux/sandbox_linux.cc b/chromium/sandbox/p
    pre_initialized_ = true;
    return seccomp_bpf_supported_;
  }
-@@ -269,6 +273,10 @@
+@@ -269,6 +273,10 @@ int SandboxLinux::GetStatus() {
          sandbox_status_flags_ |= kPIDNS;
        if (NamespaceSandbox::InNewNetNamespace())
          sandbox_status_flags_ |= kNetNS;
@@ -1194,9 +1214,10 @@ diff -Naur a/chromium/sandbox/policy/linux/sandbox_linux.cc b/chromium/sandbox/p
      }
  
      // We report whether the sandbox will be activated when renderers and
-diff -Naur a/chromium/sandbox/policy/linux/sandbox_linux.h b/chromium/sandbox/policy/linux/sandbox_linux.h
---- a/chromium/sandbox/policy/linux/sandbox_linux.h	2026-07-12 12:03:47.648582059 +0200
-+++ b/chromium/sandbox/policy/linux/sandbox_linux.h	2026-07-12 14:37:30.228212519 +0200
+diff --git a/chromium/sandbox/policy/linux/sandbox_linux.h b/chromium/sandbox/policy/linux/sandbox_linux.h
+index 4f5cc5f1bd6..60f05f5c3f1 100644
+--- a/chromium/sandbox/policy/linux/sandbox_linux.h
++++ b/chromium/sandbox/policy/linux/sandbox_linux.h
 @@ -13,6 +13,7 @@
  #include "base/memory/raw_ptr.h"
  #include "base/posix/global_descriptors.h"
@@ -1205,7 +1226,7 @@ diff -Naur a/chromium/sandbox/policy/linux/sandbox_linux.h b/chromium/sandbox/po
  #include "sandbox/linux/syscall_broker/broker_command.h"
  #include "sandbox/linux/syscall_broker/broker_file_permission.h"
  #include "sandbox/policy/export.h"
-@@ -91,6 +92,9 @@
+@@ -91,6 +92,9 @@ class SANDBOX_POLICY_EXPORT SandboxLinux {
      // User namespace sandbox active.
      kUserNS = 1 << 6,
  
@@ -1215,7 +1236,7 @@ diff -Naur a/chromium/sandbox/policy/linux/sandbox_linux.h b/chromium/sandbox/po
      // A flag that denotes an invalid sandbox status.
      kInvalid = 1 << 31,
    };
-@@ -292,6 +296,10 @@
+@@ -292,6 +296,10 @@ class SANDBOX_POLICY_EXPORT SandboxLinux {
    bool seccomp_bpf_with_tsync_supported_;  // Accurate if pre_initialized_.
    bool yama_is_enforcing_;                 // Accurate if pre_initialized_.
    bool initialize_sandbox_ran_;            // InitializeSandbox() was called.
@@ -1226,10 +1247,11 @@ diff -Naur a/chromium/sandbox/policy/linux/sandbox_linux.h b/chromium/sandbox/po
    std::unique_ptr<SetuidSandboxClient> setuid_sandbox_client_;
  #if BUILDFLAG(USING_SANITIZER)
    std::unique_ptr<__sanitizer_sandbox_arguments> sanitizer_args_;
-diff -Naur a/chromium/services/service_manager/service_process_launcher.cc b/chromium/services/service_manager/service_process_launcher.cc
---- a/chromium/services/service_manager/service_process_launcher.cc	2026-07-12 12:03:47.988583235 +0200
-+++ b/chromium/services/service_manager/service_process_launcher.cc	2026-07-12 14:37:30.232212536 +0200
-@@ -286,8 +286,14 @@
+diff --git a/chromium/services/service_manager/service_process_launcher.cc b/chromium/services/service_manager/service_process_launcher.cc
+index 60484255e65..db412917008 100644
+--- a/chromium/services/service_manager/service_process_launcher.cc
++++ b/chromium/services/service_manager/service_process_launcher.cc
+@@ -286,8 +286,14 @@ void ServiceProcessLauncher::ProcessState::StopInBackground() {
      return;
  
    int rv = -1;

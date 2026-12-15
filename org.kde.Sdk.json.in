@@ -481,8 +481,8 @@
                 {
                     "type": "git",
                     "url": "https://invent.kde.org/qt/qt/qtwebengine.git",
-                    "tag": "v6.140.0",
-                    "commit": "e081473af432e2b09d17caa3ca3bffd45992a0bd",
+                    "tag": "v6.140.1",
+                    "commit": "278f27ce6269499bbc72afb660f913e1d206f5fd",
                     "x-checker-data": {
                         "is-main-source": true,
                         "type": "json",
@@ -504,7 +504,6 @@
                         "patch/qtwebengine-flatpak-paths.patch",
                         "patch/flatpak-includedir-dbus.patch",
                         "patch/qtwebengine-Disbale-xnnpack-on-aarch64.patch",
-                        "patch/qtwebengine-pipewire-screen.patch",
                         "patch/qtwebengine-pipewire-camera.patch",
                         "patch/qtwebengine-respect-cmake-lld.patch"
                     ]
