@@ -443,11 +443,11 @@
                         {
                             "type": "git",
                             "url": "https://github.com/protocolbuffers/protobuf.git",
-                            "tag": "v37.0",
-                            "commit": "0ff1aa5eaf4fca1b1c1c6c857182328d02c475b3",
+                            "tag": "v36.2",
+                            "commit": "2c74169b34066ceb8ddb6b882fcb3fb32d737a55",
                             "x-checker-data": {
                                 "type": "git",
-                                "tag-pattern": "^(v[\\d.]+)$"
+                                "tag-pattern": "^(v36\\.[\\d.]+)$"
                             }
                         },
                         {
