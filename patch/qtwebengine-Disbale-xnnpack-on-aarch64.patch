@@ -1,8 +1,7 @@
-diff --git a/src/core/CMakeLists.txt b/src/core/CMakeLists.txt
-index e24c961e2..dc1f3a0be 100644
---- a/src/core/CMakeLists.txt
-+++ b/src/core/CMakeLists.txt
-@@ -594,6 +594,10 @@ foreach(arch ${archs})
+diff -Naur a/src/core/CMakeLists.txt b/src/core/CMakeLists.txt
+--- a/src/core/CMakeLists.txt	2026-07-12 11:56:46.142749827 +0200
++++ b/src/core/CMakeLists.txt	2026-07-12 14:26:38.736077886 +0200
+@@ -595,6 +595,10 @@
                      list(APPEND gnArgArg libyuv_use_sve=false)
                  endif()
              endif()

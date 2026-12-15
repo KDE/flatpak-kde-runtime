@@ -1,5 +1,5 @@
 diff --git a/cmake/QtToolchainHelpers.cmake b/cmake/QtToolchainHelpers.cmake
-index a4c50eb34..fdcfe348b 100644
+index 5784bb897..f8950c676 100644
 --- a/cmake/QtToolchainHelpers.cmake
 +++ b/cmake/QtToolchainHelpers.cmake
 @@ -464,13 +464,14 @@ macro(append_compiler_linker_sdk_setup)
@@ -7,15 +7,15 @@ index a4c50eb34..fdcfe348b 100644
          endif()
      else()
 -        if(QT_FEATURE_use_lld_linker OR QT_FEATURE_webengine_rust_build)
-+        if(QT_FEATURE_use_lld_linker CMAKE_LINKER_TYPE STREQUAL "LLD"
-+                 OR QT_FEATURE_webengine_rust_build)
-             list(APPEND gnArgArg clang_base_path="${QWELibClang_LLVM_BASE_PATH}")
++        if(QT_FEATURE_use_lld_linker OR CMAKE_LINKER_TYPE STREQUAL "LLD"
++                OR QT_FEATURE_webengine_rust_build)
+             list(APPEND gnArgArg clang_base_path="${QWELibClang_BASE_PATH}")
              if (QT_FEATURE_webengine_rust_build)
                  get_clang_runtime_path_version(clang_runtime_path_version)
                  list(APPEND gnArgArg clang_version="${clang_runtime_path_version}")
              endif()
 -            if(QT_FEATURE_use_lld_linker)
-+            if(QT_FEATURE_use_lld_linker CMAKE_LINKER_TYPE STREQUAL "LLD")
++            if(QT_FEATURE_use_lld_linker OR CMAKE_LINKER_TYPE STREQUAL "LLD")
                  list(APPEND gnArgArg fatal_linker_warnings=false)
              endif()
          endif()

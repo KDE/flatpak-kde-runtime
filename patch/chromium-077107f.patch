@@ -43,7 +43,7 @@ diff --git a/chromium/media/capture/video/linux/video_capture_device_factory_web
 index 3d939684..85c6ac9 100644
 --- a/chromium/media/capture/video/linux/video_capture_device_factory_webrtc.cc
 +++ b/chromium/media/capture/video/linux/video_capture_device_factory_webrtc.cc
-@@ -122,7 +122,10 @@
+@@ -181,7 +181,10 @@
  void VideoCaptureDeviceFactoryWebRtc::OnInitialized(
      webrtc::VideoCaptureOptions::Status status) {
    if (status != webrtc::VideoCaptureOptions::Status::SUCCESS) {
