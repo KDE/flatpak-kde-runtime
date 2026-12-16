@@ -14,6 +14,8 @@ lint-manifests:
   interruptible: true
   before_script:
     - git clone https://invent.kde.org/sysadmin/ci-utilities.git
+    - mkdir -p ~/.config
+    - cp buildstream.conf.readable ~/.config/buildstream.conf
   script:
     #- flatpak run --command=flatpak-builder-lint org.flatpak.Builder org.kde.Sdk.json.in
     - json-glib-validate org.kde.Sdk.json.in
@@ -31,6 +33,10 @@ lint-manifests:
     XDG_CACHE_HOME: "${CI_PROJECT_DIR}/cache"
   before_script:
     - git clone https://invent.kde.org/sysadmin/ci-utilities.git --depth=1
+    - mkdir -p ~/.config
+    - cp buildstream.conf.writable ~/.config/buildstream.conf
+    - |
+      (umask 077; printf '%s\n' "$BST_CACHE_TOKEN" > /tmp/bst-cache-token)
   script:
     - make elements/org.kde.Sdk.bst
     - bst build flatpak-images/flatpak-runtimes.bst
