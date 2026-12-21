@@ -36,6 +36,10 @@ lint-manifests:
     - mkdir -p ~/.config
     - cp buildstream.conf.writable ~/.config/buildstream.conf
     - |
+      if [ -z "${BST_CACHE_TOKEN:-}" ]; then
+        echo "BST_CACHE_TOKEN is missing from this job." >&2
+        exit 1
+      fi
       (umask 077; printf '%s\n' "$BST_CACHE_TOKEN" > /tmp/bst-cache-token)
   script:
     - make elements/org.kde.Sdk.bst
