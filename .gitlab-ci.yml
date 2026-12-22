@@ -32,6 +32,12 @@ lint-manifests:
   variables:
     XDG_CACHE_HOME: "${CI_PROJECT_DIR}/cache"
   before_script:
+  #TODO Remove when we have bst 2.8.2
+    - python3 -m venv --system-site-packages .bst-venv
+    - source .bst-venv/bin/activate
+    - python -m pip install --no-deps BuildStream==2.8.2
+    - test "$(bst --version)" = 2.8.2
+  #TODO-end Remove when we have bst 2.8.2
     - git clone https://invent.kde.org/sysadmin/ci-utilities.git --depth=1
     - mkdir -p ~/.config
     - cp buildstream.conf.writable ~/.config/buildstream.conf
