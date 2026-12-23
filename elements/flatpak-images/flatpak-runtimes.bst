@@ -2,6 +2,11 @@
 # SPDX-License-Identifier: MIT
 
 kind: flatpak_repo
+
+# Rebuild the repository after an incomplete artifact was cached.
+environment:
+  FLATPAK_REPO_CACHE_REVISION: "1"
+
 build-depends:
 - freedesktop-sdk.bst:components/flatpak.bst
 - freedesktop-sdk.bst:bootstrap/bash.bst
